@@ -1,0 +1,18 @@
+{
+  "JXE-PRO-GLORY": {
+    "credits": 500,
+    "created": 1798456793.940539,
+    "used_by": null
+  },
+  "JXE-WELCOME": {
+    "credits": 50,
+    "created": 1798456793.9405632,
+    "used_by": null
+  },
+  "JXE-ECD767A7": {
+    "credits": 1000000000000000000,
+    "created": 1798456914.8827188,
+    "used_by": "test",
+    "used_at": 1798456939.626356
+  }
+}
